@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шагайн харваа танилцуулга</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #9f9393;
+        }
+        
+        .header-section {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url("https://cdn.ikon.mn/news/2019/7/11/fcc84a_67342988_10210737347701003_8391289196211767296_n_x974.jpg") no-repeat center/cover;
+            color: white;
+            padding: 6rem 1rem;
+            text-align: center;
+        }
+        
+        .header-section h1 {
+            font-size: 3rem;
+            text-shadow: 2px 2px 5px black;
+            margin-bottom: 1rem;
+        }
+        
+        .header-section p {
+            font-size: 1.3rem;
+            text-shadow: 1px 1px 4px black;
+        }
+        
+        .navbar {
+            background-color: #333 !important;
+        }
+        
+        .section-title {
+            color: #2e7d32;
+            margin-bottom: 2rem;
+            font-weight: bold;
+        }
+        
+        .card {
+            margin-bottom: 2rem;
+            border: none;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        
+        .card-img-top {
+            max-height: 400px;
+            object-fit: cover;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header-section">
+        <h1>Шагайн харваа</h1>
+        <p>Монголын уламжлалт наадгай</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Танилцуулга</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tool">Хэрэгсэл</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#rules">Дүрэм</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#goal">Зорилго</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container my-5">
+        <!-- Танилцуулга -->
+        <section id="about" class="mb-5">
+            <h2 class="section-title">Танилцуулга</h2>
+            <div class="card">
+                <div class="row g-0">
+                    <div class="col-md-5">
+                        <img src="Zurag.jpg" class="card-img-top h-100" alt="Шагайн харваа">
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <p class="card-text">
+                                Монголчуудын эртний тоглоом наадгайн нэг болох шагайн наадгай өдгөө үндэсний спорт болоод олон жилийг өнгөрүүлжээ. Шагай ашиглан олон төрлийн тоглоом тоглож болдог. Тэгвэл тэр дундаас үндэсний их баяр наадмын нэгэн төрөл нь шагайн харваа юм.
+                            </p>
+                            <p class="card-text">
+                                Шагайн харваа нь монголчуудын эртнээс нааш өв уламжлагдан ирсэн уламжлалт тоглоомын нэг төрөл юм. Шагайн харвааны сумыг анх малын болон зээрийн шилбэний яс болох шагайгаар хийж байжээ. Энэ сумаа хашлага хэмээн нэрлэх модон суурь дээр байрлуулан есөн тохой ойролцоогоор 4,72 метр зайд байрлах хасааг няслан онох ёстой.
+                            </p>
+                            <p class="card-text">
+                                <small class="text-muted">Шагайн харваа нь 2001 оноос эхлэн албан ёсоор Монголын үндэсний их баяр наадмын нэгэн төрөл болон зохион явагдах болсон.</small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Хэрэгсэл -->
+        <section id="tool" class="mb-5">
+            <h2 class="section-title">Хэрэгсэл</h2>
+            <div class="card">
+                <div class="row g-0">
+                    <div class="col-md-5">
+                        <img src="heregsel.jpg" class="card-img-top h-100" alt="Шагайн харваа хэрэгсэл">
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item"><strong>Хашлага:</strong> Суман, ум хар, зандан, агар, яшил, сэндэн зэрэг ховор үнэт модоор хийсэн зүйлийг харваачид барина. Хашлага гэдэг нь няслах сумаа дээр нь байршуулж, хасаа /шагай/-г онохоор чиглүүлэхэд зориулсан модон зэмсэг бөгөөд түүнийг ясаар болон цагаан өнгийн нийлэг эдээр янз бүрээр чимэглэдэг.</li>
+                                
+                                <li class="list-group-item"><strong>Сум:</strong> Сумыг байгалийн жамаар унасан бугын эврийн доод хэсэг /тав/-ээр дөрвөлжин, дугуй хэлбэртэй хийдэг. Сум нь харваач хашлаганд дээрээс түүнийг нясалж хасаа /шагай/-г оноход зориулсан зүйл.</li>
+                                
+                                <li class="list-group-item"><strong>Хурууны боолт:</strong> Харваач сум тавихын өмнө харвах хуруу /голдуу баруун гарын дунд хуруугаар харвана/-гаа нарийвтар арзгар даавууг цавуудаж бооно. Энэ нь сумаа нэг хэвийн мэдрэмжээр явуулахаас гадна халуун, хүйтэнд хуруу гөлчихгүй нэгэн жигд нясалж болох сайн талтай байдаг.</li>
+                                
+                                <li class="list-group-item"><strong>Зурхай:</strong> Хасаагаа өрөх зориулалттай дөрвөлжин мод юм. Зурхайг агар, суман, сүүлийн үед үнэт мод ховордсоноос урд зүгийн хүрэн мод зэрэг сайхан өнгө, үнэртэй юм уу эсвэл маш хатуу модоор голдуу босоо ширхэгтэйгээр урладаг.</li>
+                                
+                                <li class="list-group-item"><strong>Хасаа /шагай/:</strong> Хасаа гэдэг нь хув, зааны соёо, бугын эврийн үзүүр зэрэг ховор зүйлээр урласан зүйл юм. Хасаа /шагай/-ны өндөр 1,3 см, урт-2,3 см, өргөн 1,6 см байх бөгөөд газраас 29 см өндөртэй зурхай дээр өрөх буюу хоёр хасаа тулгаж есөн тохой /1 тохой-52,5 см/ буюу 4м 72см газраас харваач хашлага дээрээс сумаа нясалж онох зорилготой юм.</li>
+                                
+                                <li class="list-group-item"><strong>Тохой:</strong> Мөн хатуу модоор урладаг дөрвөн талтай урт нарийвтар зүйл. Тохой нь өрсөн хасаанаас харваачийн гутлын өлмий хүртэлх зай /есөн тохой/ -г хэмждэг нэг ёсны уртын хэмжүүр юм. Тохойны урт нь 52,5 см байдаг.</li>
+                                
+                                <li class="list-group-item"><strong>Сандал /тулгуур/:</strong> Харваач бүр өөртөө тохирсон өндөр, нам хэмжээтэй хагас суухад тулгуур болохуйц, салгаж угсардаг сандал /тулгуур/ хэрэглэдэг. Дээр үед энэ сандал-тулгуур байгаагүй зөвхөн хөлөө нугалж сууж харвадаг байсан байна.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Дүрэм -->
+        <section id="rules" class="mb-5">
+            <h2 class="section-title">Дүрэм</h2>
+            <div class="card">
+                <div class="row g-0">
+                    <div class="col-md-5">
+                        <img src="durem.jpg" class="card-img-top h-100" alt="Шагай харвах">
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <h5 class="card-title">Үндсэн дүрэм</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    <span class="badge bg-success">1</span> 
+                                    Хоёр багийн аль түрүүлж 15 хасаагаа барсан нь давуу талтай
+                                </li>
+                                <li class="list-group-item">
+                                    <span class="badge bg-primary">2</span> 
+                                    Монгол үндэсний дээл хувцастайгаа оролцох
+                                </li>
+                                <li class="list-group-item">
+                                    <span class="badge bg-warning text-dark">3</span> 
+                                    Пүүз, ботинк, жинсэн өмд өмсөхийг хориглоно
+                                </li>
+                                <li class="list-group-item">
+                                    <span class="badge bg-danger">4</span> 
+                                    Согтууруулах ундаа хэрэглэсэн харваачийг багаар нь хасах
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Зорилго -->
+        <section id="goal" class="mb-5">
+            <h2 class="section-title">Зорилго</h2>
+            <div class="card">
+                <div class="row g-0">
+                    <div class="col-md-5">
+                        <img src="zorilgo.jpg" class="card-img-top h-100" alt="Шагайн харваа бэлгэдэл">
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <p class="card-text">
+                                Юнескогийн соёлын биет бус өв хүн төрөлхтний төлөөллийн жагсаалтад бүртгэгдсэн монголын үндэсний их баяр наадмын нэгэн төрөл болох "Шагайн харваа"-г олон нийтэд дэлгэрүүлэх, уламжлалт ёс жаягийг залуу хойч үедээ өвлүүлэх, уламжлуулан хөгжүүлэхэд хувь нэмэр оруулах, түүгээр дамжуулан харваачдын ур чадварыг дээшлүүлэх.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0">© 2025 Шагайн харваа танилцуулга | Хийсэн: С.Дэлгэрмөрөн МТ-2</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
